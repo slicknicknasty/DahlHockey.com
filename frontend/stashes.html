@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAHL - Stashes / Draftees</title>
+
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+
+<body>
+
+<nav>
+    <ul class="nav">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/teams.html">Teams</a></li>
+        <li><a href="/draftinfo.html">Draft Info</a></li>
+        <li><a href="/stashes.html" class="active">Stashes / Draftees</a></li>
+        <li><a href="/trophies.html">Trophy Cabinet</a></li>
+        <li><a href="/trades.html">Trade Ledger</a></li>
+        <li><a href="/standings.html">Standings</a></li>
+        <li><a href="/stats.html">Stats</a></li>
+        <li><a href="/playersearch.html">Player Search</a></li>
+    </ul>
+</nav>
+
+<main>
+    <h1>Stashes / Draftees</h1>
+
+    <p class="subtitle">
+        <em>
+            Players in the NHL but below the 10-game threshold will likely have their eligibility clock start this year.  
+            The stash adjustment window runs from the first day of the DAHL Draft to the 14th day of the NHL season.  
+            Stashed players may only be traded for another stashed player or if the receiving team has an open stash slot.
+        </em>
+    </p>
+ 
+    <div id="teamFilters" class="team-filter-buttons"></div>
+
+    <div class="stash-controls">
+        <input type="text" id="stashSearch" placeholder="Search players, leagues, or owners..." aria-label="Search stashes" />
+        <button id="resetSort">Reset Search/Sort</button>
+    </div>
+
+    <div id="stashes-container"></div>
+
+    
+</main>
+
+<script src="/assets/js/stashes.js"></script>
+
+</body>
+</html>

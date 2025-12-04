@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAHL - Trophy Cabinet</title>
+
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body class="trophy-page">
+
+<nav>
+    <ul class="nav">
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="/teams.html">Teams</a></li>
+        <li><a href="/draftinfo.html">Draft Info</a></li>
+        <li><a href="/stashes.html">Stashes / Draftees</a></li>
+        <li><a href="/trophies.html" class="active">Trophy Cabinet</a></li>
+        <li><a href="/trades.html">Trade Ledger</a></li>
+        <li><a href="/standings.html">Standings</a></li>
+        <li><a href="/stats.html">Stats</a></li>
+        <li><a href="/playersearch.html">Player Search</a></li>
+    </ul>
+</nav>
+
+<main>
+    <h1>Trophy Cabinet</h1>
+
+    <p class="trophy-subtitle">
+        League history, champions, and chaos. Summary stats at the top, then every trophy by season and award.
+    </p>
+
+    <section id="owner-summary" class="owner-summary-grid"></section>
+
+    <section class="trophy-filters">
+        <select id="seasonFilter">
+            <option value="all">All Seasons</option>
+        </select>
+
+        <select id="trophyFilter">
+            <option value="all">All Awards</option>
+        </select>
+
+        <input
+            type="text"
+            id="trophySearch"
+            placeholder="Search by owner, season, or award..."
+        >
+    </section>
+
+    <section id="trophy-grid" class="trophy-grid"></section>
+
+    <div id="trophy-empty" class="no-results" style="display:none;">
+        No trophies match your filters (which frankly seems unlikely in this league).
+    </div>
+</main>
+
+<script src="/assets/js/common.js"></script>
+<script src="/assets/js/trophies.js"></script>
+
+</body>
+</html>

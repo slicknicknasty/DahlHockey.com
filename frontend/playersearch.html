@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAHL - Player Search</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+    <nav>
+        <ul class="nav">
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/teams.html">Teams</a></li>
+            <li><a href="/draftinfo.html">Draft Info</a></li>
+            <li><a href="/stashes.html">Stashes / Draftees</a></li>
+            <li><a href="/trophies.html">Trophy Cabinet</a></li>
+            <li><a href="/trades.html">Trade Ledger</a></li>
+            <li><a href="/standings.html">Standings</a></li>
+            <li><a href="/stats.html">Stats</a></li>
+            <li><a href="/playersearch.html" class="active">Player Search</a></li>
+        </ul>
+    </nav>
+
+    <main class="player-search-wrapper">
+        <h1>Player Search</h1>
+        <p class="subtitle">Search ESPN league players, free agents, and DAHL stashes. This list updates every 5 minutes</p>
+        <p id="playerUpdatedLabel" class="subtitle" style="display:none;"></p>
+
+        <div class="player-search-filters">
+            <input id="playerSearchInput" type="text" placeholder="Search by player or DAHL team...">
+
+            <select id="playerTeamFilter">
+                <option value="all">All Teams</option>
+            </select>
+
+            <select id="playerStatusFilter">
+                <option value="all">All Status</option>
+                <option value="roster">Roster</option>
+                <option value="free_agent">Free Agent</option>
+                <option value="stashed">Stashed</option>
+            </select>
+
+            <select id="playerPositionFilter">
+                <option value="all">All Positions</option>
+            </select>
+
+            <button id="playerRefreshBtn" type="button">Refresh Data Now</button>
+        </div>
+
+        <div id="playerStatus" class="player-search-empty" style="display:none;"></div>
+
+        <div class="table-container">
+            <table class="player-search-table">
+                <thead>
+                    <tr>
+                        <th>Player</th>
+                        <th>Positions</th>
+                        <th>NHL Team</th>
+                        <th>DAHL Team</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="playerTableBody"></tbody>
+            </table>
+        </div>
+
+        <div id="playerEmpty" class="player-search-empty" style="display:none;">
+            No players found with the current filters.
+        </div>
+    </main>
+
+    <script src="/assets/js/common.js"></script>
+    <script src="/assets/js/playersearch.js"></script>
+</body>
+</html>

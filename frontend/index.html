@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAHL - Home</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+
+<body>
+
+<nav>
+    <ul class="nav">
+        <li><a href="/index.html" class="active">Home</a></li>
+        <li><a href="/teams.html">Teams</a></li>
+        <li><a href="/draftinfo.html">Draft Info</a></li>
+        <li><a href="/stashes.html">Stashes / Draftees</a></li>
+        <li><a href="/trophies.html">Trophy Cabinet</a></li>
+        <li><a href="/trades.html">Trade Ledger</a></li>
+        <li><a href="/standings.html">Standings</a></li>
+        <li><a href="/stats.html">Stats</a></li>
+        <li><a href="/playersearch.html">Player Search</a></li>
+    </ul>
+</nav>
+
+<main class="home-layout">
+    <section class="hero-card">
+        <div>
+            <h1>DAHL Hub</h1>
+            <p class="subtitle">Live scores, recent activity, trades, and standings in one place.</p>
+        </div>
+        <div class="hero-meta">
+            <p id="home-last-updated" class="meta-line"></p>
+        </div>
+    </section>
+
+    <section class="grid-2">
+        <div class="card">
+            <div class="card-header">
+                <h2>Scoreboard</h2>
+                <span class="badge muted">Live via ESPN</span>
+            </div>
+            <div id="scoreboard" class="card-body muted">Coming soon — waiting on ESPN endpoint.</div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <h2>Recent Activity</h2>
+                <span class="badge muted">Last 10</span>
+            </div>
+            <div id="recent-activity" class="card-body muted">Coming soon — waiting on ESPN endpoint.</div>
+        </div>
+    </section>
+
+    <section class="grid-2">
+        <div class="card">
+            <div class="card-header">
+                <h2>Recent Trades (Last 30 days)</h2>
+                <span class="badge">Auto from Trade Ledger</span>
+            </div>
+            <div class="table-container">
+                <table class="player-search-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Team 1</th>
+                            <th>Team 1 Gets</th>
+                            <th>Team 2</th>
+                            <th>Team 2 Gets</th>
+                        </tr>
+                    </thead>
+                    <tbody id="home-trades-body"></tbody>
+                </table>
+            </div>
+            <div id="home-trades-empty" class="player-search-empty" style="display:none;">
+                No trades yet this month.
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <h2>Standings</h2>
+                <span class="badge muted">Weekly Mondays 2am PT</span>
+            </div>
+            <div id="home-standings" class="card-body muted">Coming soon — standings feed pending.</div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>DAHL Fantasy Hockey League © 2025</p>
+</footer>
+
+<script src="/assets/js/common.js"></script>
+<script src="/assets/js/home.js"></script>
+
+</body>
+</html>

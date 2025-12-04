@@ -1,0 +1,11 @@
+/backend/venv
+**/__pycache__/
+*.env
+/etc/dahl-backend/dahl-service-account.json
+backend/venv/
+backend/dahl-migration/
+backend/data/draft_capital/
+backend/data/draft_ledgers/
+backend/data/player_cache.json
+**/__pycache__/
+*.pyc
