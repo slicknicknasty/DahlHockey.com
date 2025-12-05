@@ -22,12 +22,12 @@ async function loadTrades() {
         const trades = data.trades || [];
 
         const now = Date.now();
-        const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
+        const SIXTY_DAYS_MS = 60 * 24 * 60 * 60 * 1000;
 
         const recent = trades.filter(t => {
             if (!t.date) return false;
             const d = new Date(t.date).getTime();
-            return now - d <= THIRTY_DAYS_MS;
+            return now - d <= SIXTY_DAYS_MS;
         });
 
         tbody.innerHTML = "";
